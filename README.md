@@ -11,6 +11,8 @@
 |---|---|
 | `index.html` | 사이트 전체 |
 | `days/index.json` | 표시할 날짜 목록, 최신순 최대 7개 |
-| `days/YYYY-MM-DD.json` | 그날의 카드 목록 (7일이 지나면 예약 작업이 삭제) |
+| `days/YYYY-MM-DD.json` | 그날의 카드 목록 (7일이 지나면 예약 작업이 삭제). 카드: `id, sec(A·B·C), url, title, title_ko, cat, date, summary, ref, img, prev, region(KR·ASIA·'')` |
+| `weeks/index.json` | 주간 결산 목록 `{"weeks":[{"id":"2026-W49","label":"12.01–12.05"}]}`, 최신순 최대 4개 |
+| `weeks/YYYY-Www.json` | 금요일 예약 작업이 만드는 주간 결산 `{range, summary, picks[카드+note]}` |
 | `feed/latest.json` | 최신 RSS에서 요약에 필요한 항목만 뽑은 것 (Actions가 덮어씀) |
 | `scripts/fetch_feed.py` | RSS → JSON 변환기, `test_fetch_feed.py`가 그 검사 |

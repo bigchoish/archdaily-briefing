@@ -47,6 +47,15 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset
 .row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}.row .ph{flex:0 0 128px;align-self:flex-start}
 .row div{display:flex;flex-direction:column;gap:6px}.row h3{margin:0;font-size:16px;line-height:1.45}.row p{margin:0;font-size:14px;line-height:1.65;color:var(--mute)}
 .msg{color:var(--mute)}
+.ko{margin:-6px 0 0;font-size:14px;color:var(--mute);line-height:1.5}.hero .ko{font-size:17px;margin:-4px 0 0}
+.rg{font-style:normal;font-family:var(--mono);font-size:11px;border:1px solid var(--acc);color:var(--acc);padding:0 5px;margin-left:6px}
+.ph.noimg{display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--mute);text-align:center;padding:8px}
+.stale{background:#FFF4E5;border:1px solid var(--acc);color:var(--ink);padding:10px 14px;font-size:14px;margin-top:20px}
+.filt{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:14px}.filt span{font-size:12px;color:var(--mute);margin-right:4px}
+.filt button{font:inherit;font-size:13px;cursor:pointer;min-height:36px;padding:4px 14px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px}
+.filt button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+nav button.wk{border-color:var(--acc)}nav button.wk span{color:var(--acc)}
+.wsum{margin:0 0 24px;font-size:17px;line-height:1.75;color:var(--body);max-width:880px}
 footer{border-top:1px solid var(--ink);padding-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute)}
 @media(max-width:960px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.list{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.wrap{gap:40px;padding-top:28px}.tb{grid-template-columns:repeat(2,minmax(0,1fr));flex-basis:100%}.tb div:nth-child(n+3){border-top:1px solid var(--ink)}
@@ -61,62 +70,93 @@ footer{border-top:1px solid var(--ink);padding-top:16px;display:flex;flex-wrap:w
    <div><span class="mono">주거 / 타 분야</span><b id="tAB">—</b></div><div><span class="mono">출처</span><b>ArchDaily RSS</b></div>
   </div>
  </div>
- <nav id="tabs" aria-label="날짜 선택"><span class="mono hint">최근 7일 · 평일 오전 갱신</span></nav>
+ <p class="stale" id="stale" role="status" hidden></p>
+ <nav id="tabs" aria-label="날짜 선택"><span class="mono hint">최근 7일 · 평일 오전 갱신 · 주간 결산은 금요일, 4주 보관</span></nav>
+ <div class="filt" id="filt" role="group" aria-label="분류 보기" hidden><span class="mono">보기</span></div>
 </header>
 <main id="main" style="display:flex;flex-direction:column;gap:56px"><p class="msg">불러오는 중…</p></main>
 <footer><span>요약은 ArchDaily RSS 소개문만을 근거로 작성했습니다. 카드의 날짜는 게시일(UTC) 기준이며, 사진 저작권은 각 촬영 작가와 ArchDaily에 있습니다. 사내 참고용.</span><span class="mono">bigchoish.github.io/archdaily-briefing</span></footer>
 </div>
 <script>
 const $=s=>document.querySelector(s), el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
-const WD='일월화수목금토', https=u=>/^https:\/\//.test(u||'');
+const WD='일월화수목금토', https=u=>/^https:\/\//.test(u||''), REGION={KR:'국내',ASIA:'아시아'};
 const fmt=d=>d.slice(5).replace('-','.'), wd=d=>WD[new Date(d+'T00:00:00Z').getUTCDay()];
-let days=[], cur=null, cache={};
+const FILTERS=[['all','전체'],['A','주거'],['B','타 분야'],['C','그 밖의 소식']];
+let days=[], weeks=[], cur=null, filt='all', cache={};
 
 function link(p,cls,txt){const a=el('a',cls,txt); if(https(p.url)){a.href=p.url;a.target='_blank';a.rel='noopener'} return a}
 function photo(p){ // 제목과 같은 링크라 보조기기에는 숨긴다
   const a=link(p,'ph'); a.tabIndex=-1; a.setAttribute('aria-hidden','true');
-  const im=el('img'); if(https(p.img))im.src=p.img; im.alt=''; im.loading='lazy'; a.append(im); return a}
-function meta(p){const m=el('div','meta',p.cat+' · '+p.date); if(p.prev)m.append(' ',el('em',null,'· 전일')); return m}
-function title(p){const h=el('h3'); h.append(link(p,null,p.title)); return h}
+  const im=el('img'), fail=()=>{im.remove(); a.classList.add('noimg'); a.append('사진을 불러오지 못했습니다')};
+  im.alt=''; im.loading='lazy'; im.onerror=fail; a.append(im);
+  if(https(p.img))im.src=p.img; else fail();
+  return a}
+function meta(p){const m=el('div','meta',p.cat+' · '+p.date); if(REGION[p.region])m.append(el('em','rg',REGION[p.region])); if(p.prev)m.append(' ',el('em',null,'· 전일')); return m}
+function title(p){const h=el('h3'); h.append(link(p,null,p.title)); return p.title_ko?[h,el('p','ko',p.title_ko)]:[h]}
+function box(label,text){const r=el('div','ref'); r.append(el('span',null,label),el('p',null,text)); return r}
 
 function hero(p){
   const a=el('article','hero'), t=el('div','tx');
-  t.append(el('span','pick','오늘의 주거 PICK'),meta(p),title(p),el('p',null,p.summary),link(p,'more','원문 보기 →'));
+  t.append(el('span','pick','오늘의 주거 PICK'),meta(p),...title(p),el('p',null,p.summary),link(p,'more','원문 보기 →'));
   a.append(photo(p),t); return a}
 function card(p){
-  const a=el('article','card'); a.append(photo(p),meta(p),title(p),el('p',null,p.summary));
-  if(p.ref){const r=el('div','ref'); r.append(el('span',null,'→ 공동주택 설계 적용'),el('p',null,p.ref.replace(/^참고:\s*/,''))); a.append(r)}
+  const a=el('article','card'); a.append(photo(p),meta(p),...title(p),el('p',null,p.summary));
+  if(p.note)a.append(box('→ 이번 주 선정 이유',p.note));
+  else if(p.ref)a.append(box('→ 공동주택 설계 적용',p.ref.replace(/^참고:\s*/,'')));
   return a}
-function row(p){const a=el('article','row'), t=el('div'); t.append(meta(p),title(p),el('p',null,p.summary)); a.append(photo(p),t); return a}
+function row(p){const a=el('article','row'), t=el('div'); t.append(meta(p),...title(p),el('p',null,p.summary)); a.append(photo(p),t); return a}
 function grid(L,f){const g=el('div',f===row?'list':'cards'); L.forEach(p=>g.append(f(p))); return g}
 function section(no,name,tag,desc,list,body){
   if(!list.length)return;
   const s=el('section'), h=el('div','sh');
   h.append(el('span','mono no',no),el('h2',null,name),el('span','mono tag',tag),el('p',null,desc),el('span','mono cnt',String(list.length).padStart(2,'0')+' ITEMS'));
   s.append(h,...body); $('#main').append(s)}
+const split=P=>[P.filter(p=>p.sec==='A'),P.filter(p=>p.sec==='B'),P.filter(p=>p.sec!=='A'&&p.sec!=='B')]; // 분류값이 틀려도 카드가 사라지지 않게 C로
 
 function render(){
-  const P=cache[cur], m=$('#main'); m.textContent='';
-  const A=P.filter(p=>p.sec==='A'), B=P.filter(p=>p.sec==='B'), C=P.filter(p=>p.sec!=='A'&&p.sec!=='B'); // 분류값이 틀려도 카드가 사라지지 않게 C로
+  const m=$('#main'); m.textContent='';
+  document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===cur));
+  document.querySelectorAll('#filt button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filt));
+  const isWeek=cur.startsWith('w:'); $('#filt').hidden=isWeek;
+  if(isWeek){
+    const W=cache[cur], P=W.picks||[], [A,B]=split(P);
+    $('#tDate').textContent=W.range; $('#tAll').textContent=P.length+'건 선정'; $('#tAB').textContent=A.length+' / '+B.length;
+    section('W','주간 결산','이번 주','한 주 동안 실린 게시물 가운데 다시 볼 만한 것',P,[el('p','wsum',W.summary||''),grid(P,card)]);
+    return}
+  const P=cache[cur], [A,B,C]=split(P);
   $('#tDate').textContent=cur.replaceAll('-','.')+' '+wd(cur); $('#tAll').textContent=P.length+'건'; $('#tAB').textContent=A.length+' / '+B.length;
-  $('#tabs').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',days[i]===cur));
   if(!P.length){m.append(el('p','msg','이 날짜에는 게시물이 없습니다.'));return}
-  section('01','주상복합·공동주택','우선 검토','아파트·공동주택·복합용도 신작과 아파트 리노베이션',A,[hero(A[0]),...(A.length>1?[grid(A.slice(1),card)]:[])]);
-  section('02','타 분야 동향','참고','상업·문화·공공·업무 — 주거 설계에 옮겨 볼 만한 아이디어',B,[grid(B,card)]);
-  section('03','그 밖의 소식','게시 순','단독주택·리노베이션·기사·뉴스',C,[grid(C,row)])}
+  const on=k=>filt==='all'||filt===k;
+  if(on('A'))section('01','주상복합·공동주택','우선 검토','아파트·공동주택·복합용도 신작과 아파트 리노베이션',A,[hero(A[0]),...(A.length>1?[grid(A.slice(1),card)]:[])]);
+  if(on('B'))section('02','타 분야 동향','참고','상업·문화·공공·업무 — 주거 설계에 옮겨 볼 만한 아이디어',B,[grid(B,card)]);
+  if(on('C'))section('03','그 밖의 소식','게시 순','단독주택·리노베이션·기사·뉴스',C,[grid(C,row)]);
+  if(!m.childElementCount)m.append(el('p','msg','이 날짜에는 이 분류의 게시물이 없습니다.'))}
 
-async function show(d){
-  cur=d;
-  if(!cache[d]){try{const r=await fetch('days/'+d+'.json',{cache:'no-cache'}); if(!r.ok)throw 0; cache[d]=await r.json()}
-    catch(e){if(cur===d)$('#main').replaceChildren(el('p','msg','불러오지 못했습니다. 날짜를 다시 눌러 주십시오.')); return}} // 실패는 기억하지 않아 다시 누르면 재시도
-  if(cur===d)render()}
+async function show(k){
+  cur=k;
+  if(!cache[k]){const path=k.startsWith('w:')?'weeks/'+k.slice(2):'days/'+k;
+    try{const r=await fetch(path+'.json',{cache:'no-cache'}); if(!r.ok)throw 0; cache[k]=await r.json()}
+    catch(e){if(cur===k)$('#main').replaceChildren(el('p','msg','불러오지 못했습니다. 탭을 다시 눌러 주십시오.')); return}} // 실패는 기억하지 않아 다시 누르면 재시도
+  if(cur===k)render()}
+
+// 지금 시각(KST) 기준으로 이미 올라와 있어야 할 가장 최근 평일. 예약 작업이 09:38에 돌므로 10:30부터 오늘로 친다.
+function expectedDay(now=Date.now()){
+  const k=new Date(now+9*36e5), d=new Date(Date.UTC(k.getUTCFullYear(),k.getUTCMonth(),k.getUTCDate()));
+  if(k.getUTCHours()*60+k.getUTCMinutes()<630)d.setUTCDate(d.getUTCDate()-1);
+  while(d.getUTCDay()%6===0)d.setUTCDate(d.getUTCDate()-1);
+  return d.toISOString().slice(0,10)}
 
 (async()=>{
   try{const r=await fetch('days/index.json',{cache:'no-cache'}); if(!r.ok)throw 0; days=(await r.json()).days||[]}
   catch(e){$('#main').replaceChildren(el('p','msg','목록을 불러오지 못했습니다.'));return}
+  try{const r=await fetch('weeks/index.json',{cache:'no-cache'}); if(r.ok)weeks=(await r.json()).weeks||[]}catch(e){} // 주간 결산은 없어도 된다
   if(!days.length){$('#main').replaceChildren(el('p','msg','아직 브리핑이 없습니다.'));return}
-  const nav=$('#tabs'), hint=nav.firstChild;
-  days.forEach((d,i)=>{const b=el('button'); b.type='button'; b.append(el('span',null,(i?'':'최신 · ')+wd(d)),el('b',null,fmt(d))); b.onclick=()=>show(d); nav.insertBefore(b,hint)});
+  if(days[0]<expectedDay()){const s=$('#stale'); s.hidden=false;
+    s.textContent='마지막 갱신은 '+fmt(days[0])+'('+wd(days[0])+')입니다. 자동 갱신이 멈췄을 수 있으니 관리자에게 알려 주십시오.'}
+  const nav=$('#tabs'), hint=nav.firstChild, tab=(k,top,bottom,cls)=>{const b=el('button',cls); b.type='button'; b.dataset.k=k; b.append(el('span',null,top),el('b',null,bottom)); b.onclick=()=>show(k); nav.insertBefore(b,hint)};
+  days.forEach((d,i)=>tab(d,(i?'':'최신 · ')+wd(d),fmt(d)));
+  weeks.slice(0,4).forEach(w=>tab('w:'+w.id,'주간 결산',w.label,'wk'));
+  const f=$('#filt'); FILTERS.forEach(([k,t])=>{const b=el('button',null,t); b.type='button'; b.dataset.f=k; b.onclick=()=>{filt=k;render()}; f.append(b)});
   await show(days[0]);
 })();
 </script></body></html>
