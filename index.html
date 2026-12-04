@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ArchDaily 브리핑</title>
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+// Supabase 대시보드 > Project Settings > API 에서 복사해 붙여 넣는다. anon 키는 공개용이라 노출돼도 된다(보안은 RLS가 담당).
+const SUPABASE_URL = 'https://YOUR-PROJECT.supabase.co';
+const SUPABASE_ANON_KEY = 'YOUR-ANON-KEY';
+</script>
+<style>
+:root{--bg:#fbfbf9;--ink:#141414;--mute:#6b6b6b;--line:#e2e2de;--acc:#c8341e;--chip:#f0efea;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--ink:#ecebe7;--mute:#9a9a96;--line:#2c2c2a;--acc:#ff6a52;--chip:#232321;color-scheme:dark}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:28px max(16px,env(safe-area-inset-right)) 48px max(16px,env(safe-area-inset-left))}
+header{border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:20px}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.1;margin:0 0 6px;font-weight:700;text-wrap:balance}
+.sub{color:var(--mute);margin:0}
+h2{font-size:22px;margin:44px 0 4px;display:flex;gap:10px;align-items:baseline}h2 small{font-size:14px;color:var(--mute);font-weight:400}
+.desc{color:var(--mute);margin:0 0 18px;font-size:14px}
+.grid{display:grid;gap:28px 22px;grid-template-columns:repeat(3,minmax(0,1fr))}.grid.a{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px}
+.ph{display:block;aspect-ratio:3/2;overflow:hidden;background:var(--chip)}.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.ph:hover img{transform:scale(1.03)}
+.meta{font-size:13px;color:var(--mute);margin:10px 0 2px}.pv{background:var(--chip);color:var(--acc);padding:1px 6px;border-radius:3px;font-size:12px}
+h3{font-size:17px;line-height:1.35;margin:0 0 6px}.big h3{font-size:21px}h3 a{color:inherit;text-decoration:none}h3 a:hover{text-decoration:underline}
+.card p{margin:0;font-size:15px}.card .ref{margin-top:8px;font-size:14px;color:var(--mute);border-left:2px solid var(--acc);padding-left:8px}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:14px;font-size:13px;color:var(--mute)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid,.grid.a{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.ph img{transition:none}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+button,input{font:inherit;font-size:14px}
+.tabs button,.sv,.auth button{border:1px solid var(--line);background:transparent;color:var(--ink);padding:5px 12px;border-radius:999px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.tabs .keep{border-color:var(--acc);color:var(--acc)}.tabs .keep[aria-pressed="true"]{background:var(--acc);color:#fff}
+.sv{font-size:13px;margin-top:10px;color:var(--mute);padding:3px 10px}.sv[aria-pressed="true"]{border-color:var(--acc);color:var(--acc)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.auth{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px;font-size:14px;color:var(--mute)}
+.auth input{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:5px 10px;border-radius:6px;width:min(260px,100%)}
+.note{color:var(--mute);font-size:14px}
+</style></head><body><div class="wrap">
+<header><h1 id="h1">ArchDaily 브리핑</h1><p class="sub" id="sub">불러오는 중…</p></header>
+<form class="auth" id="auth" autocomplete="on"></form>
+<nav class="tabs" id="tabs" aria-label="날짜 선택"></nav>
+<p class="note">최근 7일치를 날짜별로 볼 수 있습니다. 로그인하면 카드의 ‘☆ 보관’으로 개인 보관함에 남길 수 있고, 같은 이메일로 로그인한 모든 기기에서 보입니다.</p>
+<main id="main"></main>
+<footer>출처: ArchDaily RSS. 사진은 ArchDaily 서버의 원본을 표시하며 저작권은 각 촬영 작가와 ArchDaily에 있습니다. 사내 참고용입니다. 요약은 RSS 소개문만을 근거로 작성했으며, 날짜는 게시일(UTC) 기준입니다.</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s), el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+const sb=supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
+let days=[], cur=null, saved=new Map(), user=null, cache={}, pendingEmail=null;
+const fmt=d=>d.replaceAll('-','.');
+
+async function toggle(p,b){
+  b.disabled=true;
+  const r = saved.has(p.id)
+    ? await sb.from('saved').delete().eq('post_id',p.id)
+    : await sb.from('saved').insert({post_id:p.id, card:p});
+  if(r.error){b.textContent='저장 실패'; b.disabled=false; return}
+  await loadSaved(); render()}
+function card(p,big){
+  const a=el('article','card'+(big?' big':''));
+  const ok=/^https:\/\//.test(p.url);
+  const ph=el('a','ph'); if(ok){ph.href=p.url;ph.target='_blank';ph.rel='noopener'}
+  const im=el('img'); if(/^https:\/\//.test(p.img))im.src=p.img; im.alt=p.title; im.loading='lazy'; ph.append(im); a.append(ph);
+  const m=el('div','meta',p.cat+' · '+p.date); if(p.prev){m.append(' ',el('span','pv','전일'))} a.append(m);
+  const h=el('h3'), l=el('a',null,p.title); if(ok){l.href=p.url;l.target='_blank';l.rel='noopener'} h.append(l); a.append(h);
+  a.append(el('p',null,p.summary)); if(p.ref)a.append(el('p','ref',p.ref));
+  if(user){const b=el('button','sv'); const on=saved.has(p.id); b.setAttribute('aria-pressed',on); b.textContent=on?'★ 보관됨':'☆ 보관'; b.onclick=()=>toggle(p,b); a.append(b)}
+  return a}
+function section(title,small,desc,list,cls){
+  if(!list.length)return; const m=$('#main');
+  const h=el('h2',null,title+' '); h.append(el('small',null,small)); m.append(h, el('p','desc',desc));
+  const g=el('section','grid'+(cls?' '+cls:'')); list.forEach(p=>g.append(card(p,cls==='a'))); m.append(g)}
+function render(){
+  const m=$('#main'); m.textContent='';
+  if(cur==='saved'){
+    const L=[...saved.values()];
+    $('#h1').textContent='ArchDaily 브리핑 — 내 보관함'; $('#sub').textContent='보관한 게시물 '+L.length+'건';
+    if(!L.length)m.append(el('p','note','아직 보관한 게시물이 없습니다.'));
+    section('보관함','보관 순','기간이 지나도 사라지지 않는 게시물',L);
+  } else {
+    const P=cache[cur]||[], A=P.filter(p=>p.sec==='A'), B=P.filter(p=>p.sec==='B'), C=P.filter(p=>p.sec==='C');
+    $('#h1').textContent='ArchDaily 브리핑 — '+fmt(cur); $('#sub').textContent='주거 '+A.length+'건 · 타 분야 '+B.length+'건 · 전체 '+P.length+'건';
+    section('주상복합·공동주택','우선 검토','아파트·공동주택·복합용도 신작과 아파트 리노베이션',A,'a');
+    section('타 분야 동향','참고','상업·문화·공공·업무 — 주거 설계에 참고할 만한 프로젝트',B);
+    section('그 밖의 소식','게시 순','단독주택, 리노베이션, 기사·공모전·행사·뉴스',C);
+  }
+  tabs()}
+function tabs(){
+  const t=$('#tabs'); t.textContent='';
+  days.forEach(d=>{const b=el('button',null,fmt(d).slice(5)); b.setAttribute('aria-pressed',d===cur); b.onclick=()=>show(d); t.append(b)});
+  if(user){const b=el('button','keep','★ 내 보관함 '+saved.size); b.setAttribute('aria-pressed',cur==='saved'); b.onclick=()=>show('saved'); t.append(b)}}
+async function show(d){
+  cur=d; try{localStorage.setItem('ad-tab',d)}catch(e){}
+  if(d!=='saved'&&!cache[d]){try{cache[d]=await fetch('days/'+d+'.json',{cache:'no-cache'}).then(r=>r.json())}catch(e){cache[d]=[]}}
+  render()}
+async function loadSaved(){
+  saved=new Map();
+  if(!user)return;
+  const {data,error}=await sb.from('saved').select('post_id,card').order('saved_at',{ascending:false});
+  if(!error)data.forEach(r=>saved.set(r.post_id,r.card))}
+
+// 로그인: 이메일로 6자리 코드를 받아 입력한다(비밀번호 없음).
+function authUI(msg){
+  const f=$('#auth'); f.textContent='';
+  if(user){
+    f.append(el('span',null,user.email+' 로그인됨'));
+    const o=el('button',null,'로그아웃'); o.type='button'; o.onclick=()=>sb.auth.signOut(); f.append(o);
+  } else if(pendingEmail){
+    const i=el('input'); i.name='code'; i.inputMode='numeric'; i.autocomplete='one-time-code'; i.placeholder='메일로 받은 6자리 코드'; i.required=true; i.setAttribute('aria-label','인증코드');
+    const b=el('button',null,'확인'), c=el('button',null,'다른 이메일'); c.type='button'; c.onclick=()=>{pendingEmail=null;authUI()};
+    f.append(el('span',null,pendingEmail+' 로 보낸 코드:'),i,b,c);
+    f.onsubmit=async e=>{e.preventDefault(); b.disabled=true;
+      const {error}=await sb.auth.verifyOtp({email:pendingEmail,token:i.value.trim(),type:'email'});
+      if(error)authUI('코드가 맞지 않거나 만료되었습니다.')};
+    i.focus();
+  } else {
+    const i=el('input'); i.type='email'; i.name='email'; i.autocomplete='email'; i.placeholder='회사 이메일'; i.required=true; i.setAttribute('aria-label','이메일');
+    const b=el('button',null,'보관함 로그인 코드 받기');
+    f.append(i,b);
+    f.onsubmit=async e=>{e.preventDefault(); b.disabled=true;
+      const {error}=await sb.auth.signInWithOtp({email:i.value.trim()});
+      if(error){authUI('코드를 보내지 못했습니다: '+error.message);return}
+      pendingEmail=i.value.trim(); authUI()};
+  }
+  if(msg)f.append(el('span',null,msg))}
+
+(async()=>{
+  try{days=(await fetch('days/index.json',{cache:'no-cache'}).then(r=>r.json())).days}catch(e){$('#sub').textContent='목록을 불러오지 못했습니다.';return}
+  let last=null; try{last=localStorage.getItem('ad-tab')}catch(e){}
+  // setTimeout: 이 콜백 안에서 곧바로 sb 호출을 await하면 supabase-js가 멈출 수 있다.
+  sb.auth.onAuthStateChange((_e,session)=>setTimeout(async()=>{
+    user=session?.user||null; pendingEmail=null; authUI();
+    await loadSaved(); if(!user&&cur==='saved')cur=days[0]; if(cur)render()}));
+  await show(days.includes(last)?last:days[0]);
+})();
+</script></body></html>
