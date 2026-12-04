@@ -3,6 +3,7 @@ name: fetch-feed
 on:
   schedule:
     - cron: '17 21 * * 0-4'   # UTC 일~목 21:17 = KST 월~금 06:17 (혼잡한 정각·UTC 00~08시 회피)
+    - cron: '17 23 * * 0-4'   # KST 08:17 한 번 더: 예약 실행이 빠지는 날 대비
   workflow_dispatch:          # 빠진 날 Actions 탭에서 수동 실행
   push:
     paths: ['.github/workflows/fetch-feed.yml', 'scripts/fetch_feed.py']  # 수집기를 고치면 한 번 시험 실행
