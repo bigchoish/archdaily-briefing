@@ -56,6 +56,20 @@
   "region": ""
  },
  {
+  "id": "1189497",
+  "sec": "B",
+  "url": "https://www.archdaily.com/1189497/ningbo-one-central-mixed-use-complex-p-and-t-group",
+  "title": "Ningbo One Central Mixed-Use Complex / P&T Group",
+  "title_ko": "닝보 원 센트럴 복합단지 / P&T 그룹",
+  "cat": "Retail",
+  "date": "2026.12.03",
+  "summary": "중국 닝보 인저우 신도시 북서쪽, 구도심과 신흥 남부 업무지구 사이 경계에 놓인 복합개발입니다. 단순한 복합용도 개발을 넘어 기존 도시와 확장되는 도심을 잇는 도시 관문을 지향했습니다.",
+  "ref": "참고: 구도심과 신도심 경계에서 관문 역할을 하는 복합개발 — 주상복합 저층부의 가로 연계와 도시 맥락 대응에 참고.",
+  "img": "https://images.adsttc.com/media/images/6b0e/6faf/098c/a801/8ad3/4c68/newsletter/ningbo-one-central-tower-p-and-t-group_16.jpg?1796108225",
+  "prev": true,
+  "region": "ASIA"
+ },
+ {
   "id": "1189751",
   "sec": "C",
   "url": "https://www.archdaily.com/1189751/skyline-house-luciano-kruk",
@@ -193,6 +207,48 @@
   "ref": "",
   "img": "https://images.adsttc.com/media/images/6b05/e4f7/2bc2/8501/8901/2e83/newsletter/ad-classics-the-lovell-beach-house-rudolph-m-schindler_13.jpg",
   "prev": false,
+  "region": ""
+ },
+ {
+  "id": "1189542",
+  "sec": "C",
+  "url": "https://www.archdaily.com/1189542/house-in-tatsuno-akio-isshiki-architects",
+  "title": "House in Tatsuno / Akio Isshiki Architects",
+  "title_ko": "다쓰노 주택 / 잇시키 아키오 건축사무소",
+  "cat": "Renovation",
+  "date": "2026.12.03",
+  "summary": "일본 다쓰노의 역사적 성하마을에서 판금 장인의 옛 살림집 겸 작업장을 고친 리노베이션입니다. 장소와 기존 건물의 기억, 건축주의 바람과 함께 구조·법규·예산 제약까지 설계에 반영했습니다.",
+  "ref": "",
+  "img": "https://images.adsttc.com/media/images/6b0e/e4e5/3a16/4b00/0109/3e77/newsletter/Hon_Tatsuno_Isshiki_0034.jpg?1796138480",
+  "prev": true,
+  "region": "ASIA"
+ },
+ {
+  "id": "1189545",
+  "sec": "C",
+  "url": "https://www.archdaily.com/1189545/house-of-stepped-gardens-spaces-architects-at-ka",
+  "title": "House of Stepped Gardens / Spaces Architects@ka",
+  "title_ko": "계단식 정원의 집 / 스페이시스 아키텍츠@ka",
+  "cat": "Houses",
+  "date": "2026.12.03",
+  "summary": "코치의 경사가 심한 대지에 땅을 평탄화하지 않고 지형을 따라 흘러내리는 스킵 플로어로 앉힌 주택입니다. 지형이 공간 질서를 이끌어 집이 땅에 응답하는 층들의 연속으로 읽히도록 했습니다.",
+  "ref": "",
+  "img": "https://images.adsttc.com/media/images/6b0e/e8d7/3a16/4b00/0109/3ecf/newsletter/46._Aerial_View_of_Front_Elevation.jpg?1796139394",
+  "prev": true,
+  "region": "ASIA"
+ },
+ {
+  "id": "1186530",
+  "sec": "C",
+  "url": "https://www.archdaily.com/1186530/from-paper-to-space-matter-as-sensory-architecture",
+  "title": "How Folded Paper Becomes a Freestanding Wall",
+  "title_ko": "접은 종이가 자립하는 벽이 되는 방식",
+  "cat": "기사",
+  "date": "2026.12.03",
+  "summary": "재료 선택이 외관뿐 아니라 빛·소리·촉감·시간에 대한 반응, 내구성과 환경 영향까지 좌우한다는 관점에서 쓴 글입니다. 밴쿠버 스튜디오 molo가 종이로 유연하고 감각적인 공간을 만드는 탐구를 소개합니다.",
+  "ref": "",
+  "img": "https://images.adsttc.com/media/images/6ad2/4724/8008/f401/8ba5/3fef/newsletter/from-paper-to-space-matter-as-sensory-architecture_9.jpg?1792165683",
+  "prev": true,
   "region": ""
  }
 ]
