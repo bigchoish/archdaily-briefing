@@ -128,7 +128,7 @@ function render(){
   $('#tDate').textContent=cur.replaceAll('-','.')+' '+wd(cur); $('#tAll').textContent=P.length+'건'; $('#tAB').textContent=A.length+' / '+B.length;
   if(!P.length){m.append(el('p','msg','이 날짜에는 게시물이 없습니다.'));return}
   const on=k=>filt==='all'||filt===k;
-  if(on('A'))section('01','주상복합·공동주택','우선 검토','아파트·공동주택·복합용도 신작과 아파트 리노베이션',A,[hero(A[0]),...(A.length>1?[grid(A.slice(1),card)]:[])]);
+  if(on('A')&&A.length)section('01','주상복합·공동주택','우선 검토','아파트·공동주택·복합용도 신작과 아파트 리노베이션',A,[hero(A[0]),...(A.length>1?[grid(A.slice(1),card)]:[])]);
   if(on('B'))section('02','타 분야 동향','참고','상업·문화·공공·업무 — 주거 설계에 옮겨 볼 만한 아이디어',B,[grid(B,card)]);
   if(on('C'))section('03','그 밖의 소식','게시 순','단독주택·리노베이션·기사·뉴스',C,[grid(C,row)]);
   if(!m.childElementCount)m.append(el('p','msg','이 날짜에는 이 분류의 게시물이 없습니다.'))}
