@@ -30,10 +30,9 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset
 .sh .no{font-size:13px;color:var(--acc)}.sh h2{margin:0;font-size:28px;letter-spacing:-.01em}
 .sh .tag{font-size:12px;border:1px solid var(--ink);padding:2px 8px}.sh p{margin:0;color:var(--mute);font-size:15px;flex:1 1 280px}.sh .cnt{font-size:13px;color:var(--mute)}
 .meta{font-family:var(--mono);font-size:12px;color:var(--mute);letter-spacing:.04em;text-transform:uppercase}.meta em{font-style:normal;color:var(--acc)}
-.ph{display:block;aspect-ratio:3/2;overflow:hidden;background:var(--line)}.ph img{width:100%;height:100%;object-fit:cover;display:block}
 /* 01 주거 PICK */
-.hero{display:flex;flex-wrap:wrap;gap:32px;background:var(--paper);border:1px solid var(--line);padding:24px}
-.hero .ph{flex:3 1 520px}.hero .tx{flex:2 1 320px;display:flex;flex-direction:column;gap:14px;padding:8px 0}
+.hero{display:flex;flex-wrap:wrap;gap:32px;background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--acc);padding:28px 32px}
+.hero .tx{flex:1 1 320px;display:flex;flex-direction:column;gap:14px;padding:8px 0}
 .pick{font-family:var(--mono);font-size:12px;color:var(--paper);background:var(--acc);align-self:flex-start;padding:3px 10px;letter-spacing:.08em}
 .hero h3{margin:0;font-size:32px;line-height:1.25;letter-spacing:-.01em}.hero p{margin:0;font-size:17px;line-height:1.75;color:var(--body)}
 .more{margin-top:auto;align-self:flex-start;font-family:var(--mono);font-size:13px;border-bottom:1px solid var(--ink);padding:10px 0 2px}
@@ -45,12 +44,11 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset
 .ref span{font-family:var(--mono);font-size:11px;color:var(--acc);letter-spacing:.08em}.ref p{font-size:14px;line-height:1.6;color:var(--ink)}
 /* 03 목록 */
 .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;border-top:1px solid var(--line)}
-.row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}.row .ph{flex:0 0 128px;align-self:flex-start}
+.row{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
 .row div{display:flex;flex-direction:column;gap:6px}.row h3{margin:0;font-size:16px;line-height:1.45}.row p{margin:0;font-size:14px;line-height:1.65;color:var(--mute)}
 .msg{color:var(--mute)}
 .ko{margin:-6px 0 0;font-size:14px;color:var(--mute);line-height:1.5}.hero .ko{font-size:17px;margin:-4px 0 0}
 .rg{font-style:normal;font-family:var(--mono);font-size:11px;border:1px solid var(--acc);color:var(--acc);padding:0 5px;margin-left:6px}
-.ph.noimg{display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--mute);text-align:center;padding:8px}
 .stale{background:#FFF4E5;border:1px solid var(--acc);color:var(--ink);padding:10px 14px;font-size:14px;margin-top:20px}
 .filt{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:14px}.filt span{font-size:12px;color:var(--mute);margin-right:4px}
 .filt button{font:inherit;font-size:13px;cursor:pointer;min-height:36px;padding:4px 14px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px}
@@ -60,7 +58,7 @@ nav button.wk{border-color:var(--acc)}nav button.wk span{color:var(--acc)}
 footer{border-top:1px solid var(--ink);padding-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute)}
 @media(max-width:960px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.list{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.wrap{gap:40px;padding-top:28px}.tb{grid-template-columns:repeat(2,minmax(0,1fr));flex-basis:100%}.tb div:nth-child(n+3){border-top:1px solid var(--ink)}
- .cards{grid-template-columns:minmax(0,1fr)}.hero{padding:16px;gap:20px}.hero h3{font-size:24px}.hero p{font-size:16px}.row .ph{flex-basis:96px}nav button{padding:8px 12px}}
+ .cards{grid-template-columns:minmax(0,1fr)}.hero{padding:16px;gap:20px}.hero h3{font-size:24px}.hero p{font-size:16px}nav button{padding:8px 12px}}
 </style></head><body><div class="wrap">
 <header>
  <div class="mast">
@@ -76,7 +74,7 @@ footer{border-top:1px solid var(--ink);padding-top:16px;display:flex;flex-wrap:w
  <div class="filt" id="filt" role="group" aria-label="분류 보기" hidden><span class="mono">보기</span></div>
 </header>
 <main id="main" style="display:flex;flex-direction:column;gap:56px"><p class="msg">불러오는 중…</p></main>
-<footer><span>요약은 ArchDaily RSS 소개문만을 근거로 작성했습니다. 카드의 날짜는 게시일(UTC) 기준이며, 사진 저작권은 각 촬영 작가와 ArchDaily에 있습니다. 사내 참고용.</span><span class="mono">bigchoish.github.io/archdaily-briefing</span></footer>
+<footer><span>요약은 ArchDaily RSS 소개문만을 근거로 작성했습니다. 카드의 날짜는 게시일(UTC) 기준이며, 사진과 전문은 각 카드의 원문 링크(ArchDaily)에서 확인하실 수 있습니다. 사내 참고용.</span><span class="mono">bigchoish.github.io/archdaily-briefing</span></footer>
 </div>
 <script>
 const $=s=>document.querySelector(s), el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
@@ -86,12 +84,6 @@ const FILTERS=[['all','전체'],['A','주거'],['B','타 분야'],['C','그 밖�
 let days=[], weeks=[], cur=null, filt='all', cache={};
 
 function link(p,cls,txt){const a=el('a',cls,txt); if(https(p.url)){a.href=p.url;a.target='_blank';a.rel='noopener'} return a}
-function photo(p){ // 제목과 같은 링크라 보조기기에는 숨긴다
-  const a=link(p,'ph'); a.tabIndex=-1; a.setAttribute('aria-hidden','true');
-  const im=el('img'), fail=()=>{im.remove(); a.classList.add('noimg'); a.append('사진을 불러오지 못했습니다')};
-  im.alt=''; im.loading='lazy'; im.onerror=fail; a.append(im);
-  if(https(p.img))im.src=p.img; else fail();
-  return a}
 function meta(p){const m=el('div','meta',p.cat+' · '+p.date); if(REGION[p.region])m.append(el('em','rg',REGION[p.region])); if(p.prev)m.append(' ',el('em',null,'· 전일')); return m}
 function title(p){const h=el('h3'); h.append(link(p,null,p.title)); return p.title_ko?[h,el('p','ko',p.title_ko)]:[h]}
 function box(label,text){const r=el('div','ref'); r.append(el('span',null,label),el('p',null,text)); return r}
@@ -99,13 +91,13 @@ function box(label,text){const r=el('div','ref'); r.append(el('span',null,label)
 function hero(p){
   const a=el('article','hero'), t=el('div','tx');
   t.append(el('span','pick','오늘의 주거 PICK'),meta(p),...title(p),el('p',null,p.summary),link(p,'more','원문 보기 →'));
-  a.append(photo(p),t); return a}
+  a.append(t); return a}
 function card(p){
-  const a=el('article','card'); a.append(photo(p),meta(p),...title(p),el('p',null,p.summary));
+  const a=el('article','card'); a.append(meta(p),...title(p),el('p',null,p.summary));
   if(p.note)a.append(box('→ 이번 주 선정 이유',p.note));
   else if(p.ref)a.append(box('→ 공동주택 설계 적용',p.ref.replace(/^참고:\s*/,'')));
   return a}
-function row(p){const a=el('article','row'), t=el('div'); t.append(meta(p),...title(p),el('p',null,p.summary)); a.append(photo(p),t); return a}
+function row(p){const a=el('article','row'), t=el('div'); t.append(meta(p),...title(p),el('p',null,p.summary)); a.append(t); return a}
 function grid(L,f){const g=el('div',f===row?'list':'cards'); L.forEach(p=>g.append(f(p))); return g}
 function section(no,name,tag,desc,list,body){
   if(!list.length)return;
