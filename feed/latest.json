@@ -1,229 +1,239 @@
 {
- "fetched_at": "2026-12-25T03:03:26+00:00",
+ "fetched_at": "2026-12-28T00:39:10+00:00",
  "items": [
   {
-   "title": "Aflora Tulum - Bamboo Reception / Arquitectura Mixta",
-   "url": "https://www.archdaily.com/1190870/aflora-tulum-bamboo-reception-arquitectura-mixta",
+   "title": "Rost House / Cedrus Studio",
+   "url": "https://www.archdaily.com/1190811/rost-house-cedrus-studio",
+   "categories": [
+    "Houses"
+   ],
+   "pubDate": "2026-12-27T17:00:00+00:00",
+   "description": "Rising quietly from the foothills of the Alborz Mountains, Rost House transforms a view-constrained suburban plot into an inward-looking sanctuary by turning the sky into its primary landscape and drawing natural light deep into domestic life.",
+   "img": "https://images.adsttc.com/media/images/6b2b/eecc/70ad/ec54/dd7e/fbe3/newsletter/rost-house-cedrus-studio_27.jpg?1798041303"
+  },
+  {
+   "title": "Aleph House / Estudio Galera",
+   "url": "https://www.archdaily.com/1190871/aleph-house-estudio-galera",
+   "categories": [
+    "Houses"
+   ],
+   "pubDate": "2026-12-27T16:00:00+00:00",
+   "description": "Aleph House is situated on a plot of land at the entrance to the golf course in Cariló . This lot is the first in a block bordering the course. The irregularly shaped plot is surrounded by three streets facing a parking area that transforms the wooded area into an urban environment during the summer. In contrast, the minimal activity during the rest of the year allows for the preservation of plant species whose sweet nectar attracts hummingbirds. A hummingbird viewing area was designed for this purpose, accessible from a path in front of the house.",
+   "img": "https://images.adsttc.com/media/images/6b2c/35a0/3184/a500/0113/ab5a/newsletter/Diego_Medina_-_07.jpg?1798059449"
+  },
+  {
+   "title": "Vibra Caffé + Concept Store / Miguel Amado Arquitectos",
+   "url": "https://www.archdaily.com/1024235/vibra-caffe-plus-concept-store-miguel-amado-arquitectos",
+   "categories": [
+    "Coffee Shop Interiors"
+   ],
+   "pubDate": "2026-12-27T15:00:00+00:00",
+   "description": "The project is located in 8 Marvila, in the former wine cellars of Abel Pereira da Fonseca in Lisbon, an iconic location where the spaces are defined by their historic wine cellars. Today, 8 Marvila has become a place where art, culture, commerce, bars, and restaurants converge, offering a true cultural haven for both residents and visitors to Lisbon. The project embraces a genuine philosophy of material reuse, incorporating rubble, wood, iron, and metal sheets, as well as the old warehouse counters. This approach resulted in a temporary and dynamic rehabilitation of an old industrial space.",
+   "img": "https://images.adsttc.com/media/images/674c/b891/5cc5/4b01/7a40/7f15/newsletter/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_7.jpg?1733081284"
+  },
+  {
+   "title": "Itaara da Serra Houses / Pablo Patriota Arquitetos Associados",
+   "url": "https://www.archdaily.com/1036921/itaara-da-serra-houses-pablo-patriota-arquitetos-associados",
+   "categories": [
+    "Houses"
+   ],
+   "pubDate": "2026-12-27T13:00:00+00:00",
+   "description": "The starting point for Itaara da Serra was a request from a friend to visit a piece of land in Serra Negra, a rural area of Bezerros - PE. The lot had been abandoned for years, with vegetation so high that it made inspection impossible. After a few weeks of cleaning - without deforestation - the architect and his visiting partner, Cléber, returned and found a large rock with an exceptional view facing south, from where one can see Bezerros, Sairé, and Gravatá.",
+   "img": "https://images.adsttc.com/media/images/6938/572f/e123/2a00/01c3/8410/newsletter/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__15__copiar.jpg?1765300050"
+  },
+  {
+   "title": "Wass House / Studio MM Architect",
+   "url": "https://www.archdaily.com/1037210/wass-house-studio-mm-architect",
+   "categories": [
+    "Houses"
+   ],
+   "pubDate": "2026-12-27T11:00:00+00:00",
+   "description": "Set in a sloping meadow surrounded by dense forest in Accord , New York, Wass House is a modern renovation that transforms an existing gabled house into a multi-volume home with a courtyard and pool. Designed for a creative couple working in art and fashion, the project fulfills their vision of hosting children and future grandchildren in a fun, spacious, and memorable setting.",
+   "img": "https://images.adsttc.com/media/images/6943/ff03/9d4e/bd00/013b/bb19/newsletter/Galli_Accord_NY-177.jpg?1766064668"
+  },
+  {
+   "title": "Cohouse BoGard / Groep 3",
+   "url": "https://www.archdaily.com/1189718/cohouse-bogard-groep-3",
+   "categories": [
+    "Coliving"
+   ],
+   "pubDate": "2026-12-27T10:00:00+00:00",
+   "description": "Cohouse BoGard brings a contemporary way of living to the outskirts of the city: small-scale cohousing where privacy and a sense of community reinforce one another, with the open nature reserve of the Wulgenbroeken right on the doorstep.",
+   "img": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495"
+  },
+  {
+   "title": "Health Beyond the Hospital: Architecture for Care and Well-Being in 2026",
+   "url": "https://www.archdaily.com/1190196/health-beyond-the-hospital-architecture-for-care-and-well-being-in-2026",
+   "categories": [],
+   "pubDate": "2026-12-27T07:30:00+00:00",
+   "description": "By defining health as a state of physical, mental, and social well-being , rather than merely the absence of disease, the World Health Organization establishes an understanding of health that extends beyond the scope of medical care. This perspective also broadens our understanding of architecture's role in promoting health. Beyond ensuring healthy indoor environments , providing environmental comfort, and designing spaces for medical treatment, it invites us to consider how the built environment shapes individual experiences .",
+   "img": "https://images.adsttc.com/media/images/6b1c/815a/af8e/cd01/8aa2/1d95/newsletter/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_11.jpg?1797030241"
+  },
+  {
+   "title": "CITE LEOPARD / LOCALARCHITECTURE",
+   "url": "https://www.archdaily.com/1189955/cite-leopard-localarchitecture",
+   "categories": [
+    "Apartments"
+   ],
+   "pubDate": "2026-12-27T06:00:00+00:00",
+   "description": "La Cité Léopard is the first urban block to be developed as part of the East Carouge Master Plan. On the outskirts of Geneva, an entire section of the city is undergoing transformation. In this historically working-class neighbourhood, the traditional urban block has been reinterpreted around a shared garden courtyard, open to the public and conceived as a green lung for the neighbourhood. By giving prominence to spaces that foster social interaction and diversity, the project seeks to preserve and renew the spirit of the site's history.",
+   "img": "https://images.adsttc.com/media/images/6b17/ea3c/1c13/4b00/01b8/86f9/newsletter/Le_opard_MG_001_Archdaily.jpg?1796729426"
+  },
+  {
+   "title": "Côté Bougie Flagship Store / Benhamou Studio",
+   "url": "https://www.archdaily.com/1190574/cote-bougie-flagship-store-benhamou-studio",
+   "categories": [
+    "Retail Interiors"
+   ],
+   "pubDate": "2026-12-26T21:00:00+00:00",
+   "description": "Designed by Benhamou Studio, under the direction of interior architect and creative director Youssef Benhamou, the Côté Bougie flagship store in Casablanca is a 107 m² space where architecture, materiality and light are made to work together. The candle house, born in Marrakech, needed a shop that would feel like an experience rather than a display.",
+   "img": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93d8/newsletter/01_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604487"
+  },
+  {
+   "title": "Floating Forms House / MUAZ RAHMAN ARCHITECTS",
+   "url": "https://www.archdaily.com/1189922/floating-forms-house-muaz-rahman-architects",
+   "categories": [
+    "Houses"
+   ],
+   "pubDate": "2026-12-26T17:00:00+00:00",
+   "description": "Appearing to hover above the landscape, floating forms and overlapping planes give this residence its distinctive architectural character. Set within a half-acre site in Kochi , this 12,000 sq ft home explores weight, balance and spatial openness. Its defining suspended wall extends beyond the building envelope, creating a striking composition while shielding the interiors from the western sun. Beneath it, floating volumes extend over shaded verandahs and glass-lined living spaces. These hovering masses create a rhythmic interplay of depth and shadow across the facade, lending the residence the calm of a shaded retreat within the landscape.",
+   "img": "https://images.adsttc.com/media/images/6b16/d463/1c13/4b00/01b8/8496/newsletter/HFW1.jpg?1796658376"
+  },
+  {
+   "title": "Calasanz Apartment / Iterare arquitectos",
+   "url": "https://www.archdaily.com/1190890/calasanz-apartment-iterare-arquitectos",
+   "categories": [
+    "Apartment Interiors"
+   ],
+   "pubDate": "2026-12-26T16:00:00+00:00",
+   "description": "At the heart of Albacete , a short walk from the Abelardo Sánchez park, this interior renovation occupies the first floor of a 1970s building. Its outline, shaped by the block it sits on, leaves an apartment of irregular angles — one the project does not correct so much as take as its starting point: the layout bends to that inherited geometry rather than forcing a new shape onto it.",
+   "img": "https://images.adsttc.com/media/images/6b2d/32b4/3184/a500/0113/ac7a/newsletter/ITERARE_ARQUITECTOS_CALASANZ_APARTMENT_01.jpg?1798124233"
+  },
+  {
+   "title": "Maree House / Circle Studio Architects",
+   "url": "https://www.archdaily.com/1034333/maree-house-circle-studio-architects",
    "categories": [
     "Residential Architecture"
    ],
-   "pubDate": "2026-12-24T19:00:00+00:00",
-   "description": "A sculptural bamboo skin transforms the reception of Aflora Tulum into an architectural portal, creating a gradual transition between the surrounding jungle and a residential community shaped by nature, art, and contemporary living.",
-   "img": "https://images.adsttc.com/media/images/6b2c/341c/3184/a500/0113/ab4a/newsletter/ArquitecturaMixtaAflora13PachamotherMedia.jpg?1798059074"
+   "pubDate": "2026-12-26T15:00:00+00:00",
+   "description": "Maree House is a home for a local doctor and her family in Yarraville . The goal was to create characterful spaces with different zones and atmospheres, whilst maintaining flow. The client bought the long block because of its potential to accommodate a lap pool. Being an avid swimmer, it was important for the pool to be functionally accessible for daily swims, as well as a visual feature. An important part of the brief was for each room to have large windows with a garden view. Backyard, courtyards, and balconies ensure there is always a connection outside.",
+   "img": "https://images.adsttc.com/media/images/68d1/33b2/0469/df00/01df/2876/newsletter/Maree_House_CSA-36.jpg?1758540892"
   },
   {
-   "title": "Amadora Public Library / Saraiva + Associados",
-   "url": "https://www.archdaily.com/1190674/amadora-public-library-saraiva-plus-associados",
+   "title": "Casamirador Catarina Building / Gisele Borges Arquitetura",
+   "url": "https://www.archdaily.com/1190679/casamirador-catarina-building-gisele-borges-arquitetura",
    "categories": [
-    "Library"
+    "Apartments"
    ],
-   "pubDate": "2026-12-24T17:00:00+00:00",
-   "description": "The former premises, shared with the staff room, were too small and no longer met current functional and technical requirements, which led to their complete demolition. The school itself, with more than five decades of history, is an urban landmark closely tied to the identity of its neighbourhood, and generations of local people were educated in its classrooms and courtyards. The project is conceived as a chance to restore the physical, environmental and educational vitality of this key facility, so that it can keep its structuring role in the municipality's school network.",
-   "img": "https://images.adsttc.com/media/images/6b29/69d6/3184/a500/0113/9b82/newsletter/20261019-BibliotecaAmadora_SA-9376.jpg?1797876218"
+   "pubDate": "2026-12-26T13:00:00+00:00",
+   "description": "In the Lourdes neighborhood of Belo Horizonte , the Catarina Building stacks eleven distinct residences like staggered boxes. The constraints of a small, trapezoidal lot became the very source of its form.",
+   "img": "https://images.adsttc.com/media/images/6b29/7581/3184/a500/0113/9bee/newsletter/12-LEANDRO.jpg?1797879225"
   },
   {
-   "title": "IBSP II House / Ignacio Rojas Hirigoyen Arquitectos + Leonardo Guzmán Valencia",
-   "url": "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia",
-   "categories": [
-    "Houses"
-   ],
-   "pubDate": "2026-12-24T15:00:00+00:00",
-   "description": "IBSP II is a residence built in Matanzas , facing the Pacific Ocean, on a slope of nearly 45° exposed to coastal wind, salinity, and solar radiation. Its form responds precisely to these conditions, yet it does not constitute a model designed to be repeated. The house is a concrete configuration of a system that standardizes certain construction methods without predetermining the architectural outcome.",
-   "img": "https://images.adsttc.com/media/images/6b2c/2455/5068/a657/02b8/9b38/newsletter/vivienda-ibsp-ii-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia_11.jpg?1798055015"
-  },
-  {
-   "title": "Earth House / Gávea Arquitetos",
-   "url": "https://www.archdaily.com/1190330/earth-house-gavea-arquitetos",
+   "title": "Casa Roca / PPAA",
+   "url": "https://www.archdaily.com/1036822/casa-roca-ppaa",
    "categories": [
     "Houses"
    ],
-   "pubDate": "2026-12-24T13:00:00+00:00",
-   "description": "The project arises from the need to rebuild from the ashes of a house destroyed by fire. In reclaiming this memory, the new proposal carries a poetic yet technical dimension: an architecture that shelters and endures.",
-   "img": "https://images.adsttc.com/media/images/6b21/30de/6815/5500/01df/f404/newsletter/Gavea_Casa_de_terra_2.jpg?1797337334"
+   "pubDate": "2026-12-26T11:00:00+00:00",
+   "description": "Casa Roca is located in Yosemite Lakes , a prime location offering exceptional natural surroundings and stunning views of the national park. This house was designed with the primary objective of maximizing these views and creating visual transparency.",
+   "img": "https://images.adsttc.com/media/images/693a/e89e/0943/f06f/a1b0/c9ff/newsletter/casa-roca-ppaa_24.jpg?1765468327"
   },
   {
-   "title": "King’s Gate Caernarfon Castle / Buttress",
-   "url": "https://www.archdaily.com/1005214/kings-gate-caernarfon-castle-buttress",
+   "title": "The Green House: Lille Løren Park, Oslo / HRTB arkitekter",
+   "url": "https://www.archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter",
    "categories": [
-    "Restoration"
+    "Housing"
    ],
-   "pubDate": "2026-12-24T10:00:00+00:00",
-   "description": "Buttress has completed work on the three-year-long program of conservation and enhancement works at Caernarfon Castle for Cadw. The principal gatehouse, King's Gate, will now allow visitors to access certain areas of the medieval gatehouse for the first time in centuries.",
-   "img": "https://images.adsttc.com/media/images/64d3/8352/5e98/9401/7cfb/9e95/newsletter/kings-gate-caernarfon-castle-buttress_4.jpg?1691583361"
+   "pubDate": "2026-12-26T10:00:00+00:00",
+   "description": "The project completes Lille Løren Park, a mixed-use development in the former industrial zone of Løren in Oslo which is now being transformed into a vibrant residential neighborhood. The development contains apartments, a kindergarten, a neighborhood square, a shared-space street, and communal amenities. Occupying a prominent position on the western edge of the park with 37 apartments and communal facilities with guest apartments, the building is conceived as a green landmark where architecture, landscape, and everyday life are brought together into a single composition.",
+   "img": "https://images.adsttc.com/media/images/6b21/13b4/6815/5500/01df/f28c/newsletter/01_Ivan_Zivanovic.jpg?1797329864"
   },
   {
-   "title": "Why Architects Keep Returning to Lime",
-   "url": "https://www.archdaily.com/1017261/why-architects-keep-returning-to-lime",
+   "title": "Reuse, Systems, and Everyday Needs: What Architecture Awards Reward Today",
+   "url": "https://www.archdaily.com/1189003/reuse-systems-and-everyday-needs-what-architecture-awards-reward-today",
    "categories": [],
-   "pubDate": "2026-12-24T07:30:00+00:00",
-   "description": "The history of the use of lime in the construction industry dates back thousands of years, spanning cultures and communities worldwide. In fact, around 4000 B.C., the ancient Egyptians used quicklime mixed with water as a building material for their pyramids. Although lime has multiple applications in the food and agricultural industries, as well as in chemical, mining , and steel industries, in architecture it is one of the main construction materials due to its versatility, adhesion, waterproofing, workability, performance, setting, and durability, which allow for the creation of masonry mortars, interior or exterior plasters, among other functions.",
-   "img": "https://images.adsttc.com/media/images/6659/c69f/f2be/df02/4f71/700f/newsletter/que-aporta-el-uso-de-la-cal-en-la-arquitectura_24.jpg?1717159594"
+   "pubDate": "2026-12-26T07:30:00+00:00",
+   "description": "Architectural awards have traditionally given considerable attention to a building's spatial organisation, material expression and formal qualities. Recent award-winning projects also bring attention to the social, environmental and institutional conditions that architecture can influence. A relocatable bamboo dwelling in Bangladesh, a transformed convention centre in Belgium and a public housing model in Spain have little in common in their form, scale or programme. What connects them is the way each addresses circumstances that extend beyond the design of an individual building.",
+   "img": "https://images.adsttc.com/media/images/6b00/3c27/c23f/1f6a/4351/6c2b/newsletter/beyond-the-building-what-defines-architectural-excellence-today_13.jpg?1795177537"
   },
   {
-   "title": "Alaverdi Resort / Surgula Studio",
-   "url": "https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio",
+   "title": "Cabin Karlsoy / Resell+Nicca",
+   "url": "https://www.archdaily.com/1190293/cabin-karlsoy-resell-plus-nicca",
    "categories": [
-    "Hotels"
+    "Residential Architecture"
    ],
-   "pubDate": "2026-12-24T07:00:00+00:00",
-   "description": "Beside the historic Alaverdi Monastery in eastern Georgia, a 38-key independent resort translates the country's ecclesiastical and rock-cut heritage into a contemporary place of retreat.",
-   "img": "https://images.adsttc.com/media/images/6b22/b65e/6815/5500/01df/fd12/newsletter/facade___4_.jpg?1797437155"
+   "pubDate": "2026-12-26T06:00:00+00:00",
+   "description": "A few years back, architectural firm Resell & Nicca was contacted by a couple who wanted to build a cabin for themselves and their two children in a forested area in southeastern Norway. His family had owned land in the area for several generations and made a living from logging and forestry. The site was an untouched piece of forest with a number of pine trees, lush shrubbery and moss-covered rock.",
+   "img": "https://images.adsttc.com/media/images/6b21/175c/6815/5500/01df/f319/newsletter/3.jpg?1797330810"
   },
   {
-   "title": "Barcelona’s New Waterfront Venue and Istanbul’s Upcoming Museum: This Week’s Review",
-   "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review",
-   "categories": [],
-   "pubDate": "2026-12-24T06:30:00+00:00",
-   "description": "Architecture is increasingly shaped by the ways buildings negotiate their relationship with the public realm, whether through the transformation of existing urban infrastructure, the creation of new civic destinations, or the integration of social programs into large-scale developments. This week's selection looks at how these relationships are being reconsidered across different contexts, from the role of cultural institutions in reconnecting cities with their waterfronts to the changing expectations placed on educational, commercial, and sports facilities. Beyond individual building programs, the projects point to a broader interest in architecture as a framework for collective life, where accessibility, urban continuity, and a sense of shared identity become as important as the buildings themselves. Meanwhile, recent project updates and new proposals offer a glimpse into how these questions are taking shape in cities around the world.",
-   "img": "https://images.adsttc.com/media/images/6b2b/cd44/70ad/ec54/dd7e/fabb/newsletter/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review_7.jpg?1798032752"
-  },
-  {
-   "title": "Delft Student Rowing Association Laga | Circular clubhouse / de Architekten Cie",
-   "url": "https://www.archdaily.com/1190394/delft-student-rowing-association-laga-circular-clubhouse-de-architekten-cie",
+   "title": "ZuF Building / ALVMTR + Beltrán Miceli Arquitectos",
+   "url": "https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos",
    "categories": [
-    "Recreation & Training"
+    "Apartments"
    ],
-   "pubDate": "2026-12-24T06:00:00+00:00",
-   "description": "Delftsche Studenten RoeiVereeniging Laga is one of the oldest and most prominent rowing clubs in the Netherlands. With a growing membership and a strong sporting tradition, the club is gaining a new home at De Nieuwe Haven in Delft . Laga has deliberately opted for a design that places sustainability and circularity at its core. de Architekten Cie. has incorporated reclaimed materials into the new building, combining them with a bold architectural gesture. Together with the exposed timber structure, this creates a building that embodies an inspiring narrative for Laga: an optimistic building that demonstrates how circularity can contribute to a positive and inspiring future.",
-   "img": "https://images.adsttc.com/media/images/6b22/b5af/6815/5500/01df/fcea/newsletter/__de_Architekten_Cie_Laga_Fotograaf_Ernst_van_Raaphorst_2026_03.jpg?1797436897"
+   "pubDate": "2026-12-25T19:00:00+00:00",
+   "description": "The residential complex is organized into two blocks that contain a total of 19 housing units, articulated around a close relationship between architecture, landscape, and the care of shared spaces. The front block features through-units with two bedrooms, favoring cross-ventilation and a direct connection to the outdoors, while the rear block houses the one-bedroom and studio apartments.",
+   "img": "https://images.adsttc.com/media/images/6b2c/3ad5/3184/a500/0113/abb5/newsletter/01-b.jpg?1798060811"
   },
   {
-   "title": "From Diplomacy to Mobility: Six Legislative Responses Cities Are Using to Confront Climate Change",
-   "url": "https://www.archdaily.com/1036162/from-diplomacy-to-mobility-six-legislative-responses-cities-are-using-to-confront-climate-change",
-   "categories": [],
-   "pubDate": "2026-12-24T05:30:00+00:00",
-   "description": "From building codes to mobility restrictions and new diplomatic roles within city governments, climate policy is increasingly being shaped at the local level through a widening range of legislative and institutional tools. Cities as varied as Sydney , Boston , New York , Paris , Miami , and dozens across Latin America are adopting targeted strategies that reflect their distinct environmental pressures and governance structures. These initiatives range from all-electric and net-zero construction requirements , to traffic-control measures designed to curb the social costs of private vehicle use, to emerging forms of urban diplomacy that coordinate responses to rising temperatures and biodiversity loss. These approaches illustrate how territorial management is evolving in response to the accelerating climate crisis , and how local governments are experimenting with regulation and collaboration to confront challenges that are at once global and deeply place-specific.",
-   "img": "https://images.adsttc.com/media/images/691c/1fca/c827/5e01/7d47/32f8/newsletter/from-diplomacy-to-mobility-six-legislative-responses-cities-are-using-to-confront-climate-change_6.jpg?1763450838"
-  },
-  {
-   "title": "Farewell to Masters: Remembering the Architects We Lost in 2026",
-   "url": "https://www.archdaily.com/1190637/farewell-to-masters-remembering-the-architects-we-lost-in-2026",
-   "categories": [],
-   "pubDate": "2026-12-24T04:00:00+00:00",
-   "description": "Each year closes with an accounting of what architecture has built and, more quietly, of the people it has lost. The architects, conservators, historians, and artists who died in 2026 came from distant generations and from contexts that rarely touched, from the conservation of English country houses and a Gothic monastery in Coimbra to railway stations in France and Japan , a practice in Lagos, and a concrete house outside Boston . Their careers describe a discipline carried by institutions and territories as much as by buildings, and sustained by forms of care.",
-   "img": "https://images.adsttc.com/media/images/6b2b/a2a9/5068/a657/02b8/972b/newsletter/farewell-to-masters-remembering-the-architects-we-lost-in-2026_2.jpg?1798021811"
-  },
-  {
-   "title": "Curro Edenvale / BPAS Architect",
-   "url": "https://www.archdaily.com/1190718/curro-edenvale-bpas-architect",
-   "categories": [
-    "Schools"
-   ],
-   "pubDate": "2026-12-24T03:00:00+00:00",
-   "description": "Between 2022 and 2024, CURRO Edenvale School, Johannesburg, embarked on an ambitious project to expand its campus with four new facilities, enriching its educational environment. These developments were designed to supplement the existing infrastructure while adhering to the school's architectural language and reimagining educational spaces.",
-   "img": "https://images.adsttc.com/media/images/6b2a/86ae/3184/a500/0113/a14f/newsletter/Edu-Hub.jpg?1797949131"
-  },
-  {
-   "title": "Bangalow Road House / Son Studio",
-   "url": "https://www.archdaily.com/1023297/bangalow-road-house-son-studio",
+   "title": "Tupin House / BLOCO Arquitetos",
+   "url": "https://www.archdaily.com/1068530/tupin-house-bloco-arquitetos",
    "categories": [
     "Houses"
    ],
-   "pubDate": "2026-12-24T02:00:00+00:00",
-   "description": "Inhabiting a narrow 360m² corner block in Byron Bay , Bangalow Road House thoughtfully embraces its site constraints to create an efficient, small-footprint family home. Faced with the site's limited dimensions, the design employs an elevated plan to accommodate the internal floor area requirements for a three-bedroom home. It comprises three rectangular volumes, each serving different programmatic functions.",
-   "img": "https://images.adsttc.com/media/images/672d/6c60/3dfd/b47a/2c10/f7d0/newsletter/bangalow-road-house-son-studio_17.jpg?1731030136"
+   "pubDate": "2026-12-25T17:00:00+00:00",
+   "description": "Tupin House is located in a gated community in the Park Way Mansions Sector, about 20 km from downtown Brasília. Situated on a 2,100-square-meter lot, the residence was designed to maximize the integration between indoor and outdoor spaces.",
+   "img": "https://images.adsttc.com/media/images/6949/a671/5053/3d01/8892/cd77/newsletter/casa-tupin-bloco-arquitetos_25.jpg?1766434429"
   },
   {
-   "title": "Infinite Island School Complex, Hangzhou / GLA",
-   "url": "https://www.archdaily.com/1190762/infinite-island-school-complex-hangzhou-gla",
+   "title": "129ELL Row House Renovation in Sabadell / Vallribera Noray Arquitectes",
+   "url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes",
    "categories": [
-    "Educational Architecture"
+    "Renovation"
    ],
-   "pubDate": "2026-12-24T00:00:00+00:00",
-   "description": "Louis Kahn once described the origin of a school as a gathering beneath a tree, where people share ideas and learning emerges naturally. This concept suggests that a school is first a place shaped by human interaction, and only then a building. At Xingman Yunzhu School Complex in Hangzhou , this idea is reinterpreted within a high-density urban context, where the traditional ground has been replaced by an elevated platform above a metro depot.",
-   "img": "https://images.adsttc.com/media/images/6b2b/6c23/3184/a500/0113/a44e/newsletter/DSC00099-Edit.jpg?1798007868"
+   "pubDate": "2026-12-25T15:00:00+00:00",
+   "description": "When this family commissioned us to renovate their home, they spoke to us about how they live rather than how many rooms they need. They told us how they coexist with their children, how they prefer crafts to watching TV, and how they like to wake up with a cold shower. Together, we worked on what “living well” meant to them, ignoring conventions, traditions, and rigid regulations. We translated their needs into the essential habitability conditions required to update this house in the historic center of Sabadell.",
+   "img": "https://images.adsttc.com/media/images/6b2c/746f/70ad/ec25/a404/6743/newsletter/129ell-reforma-de-casa-entre-medianeras-en-sabadell-vallribera-noray-arquitectes_2.jpg?1798075518"
   },
   {
-   "title": "Amina Wind Resort / Jaime Guzman Creative Group",
-   "url": "https://www.archdaily.com/1190813/amina-wind-resort-jaime-guzman-creative-group",
-   "categories": [
-    "Hotels"
-   ],
-   "pubDate": "2026-12-23T19:00:00+00:00",
-   "description": "Ámina Wind Resort stands on a twenty-kilometre stretch of untouched beach south of La Ventana , in Baja California Sur, facing the Sea of Cortez — the water Jacques Cousteau called \"the world's aquarium\" — and one of the most recognised kitesurfing destinations in the world. It is a residential development operating as a fully off-grid boutique hotel, and it took almost six years to build.",
-   "img": "https://images.adsttc.com/media/images/6b2b/dfe0/3184/a500/0113/a708/newsletter/Jaime_Guzman_Creative_Group_Amina_01.jpg?1798037496"
-  },
-  {
-   "title": "Estrela Azul House / Siqueira + Azul Arquitetura",
-   "url": "https://www.archdaily.com/1190624/estrela-azul-house-siqueira-plus-azul-arquitetura",
+   "title": "House in Galamares / atelier RUA",
+   "url": "https://www.archdaily.com/1037610/house-in-galamares-atelier-rua",
    "categories": [
     "Houses"
    ],
-   "pubDate": "2026-12-23T17:00:00+00:00",
-   "description": "Immersed in the lush vegetation of the Costa Verde, Casa Estrela Azul emerges as an extension of the landscape. Conceived around the idea of complete integration into nature, the architecture is oriented toward the horizon, dissolving the boundaries between interior and exterior and creating generous shaded zones that form transitional and living spaces between inside and out. This spatial fluidity allows daily life to unfold in direct contact with the surrounding natural elements.",
-   "img": "https://images.adsttc.com/media/images/6b23/e378/3da7/2700/0111/1234/newsletter/Blue_Star_House_04.jpg?1797514300"
+   "pubDate": "2026-12-25T13:00:00+00:00",
+   "description": "About 30 minutes from Lisbon, with a privileged view of the Serra de Sintra , a project for a single-family dwelling of 420 m² is being developed, distributed across two floors above ground and a basement.",
+   "img": "https://images.adsttc.com/media/images/6949/9d65/9d4e/bd00/013b/c05b/newsletter/AtelierRUAGalamaresFN2730.jpg?1766432187"
   },
   {
-   "title": "CEFE Las Cometas Cultural and Sports Center / aRE - Arquitectura en Estudio + OPUS",
-   "url": "https://www.archdaily.com/1190717/cefe-las-cometas-cultural-and-sports-center-are-arquitectura-en-estudio-plus-opus",
-   "categories": [
-    "Cultural Center"
-   ],
-   "pubDate": "2026-12-23T15:00:00+00:00",
-   "description": "Las Cometas is one of Bogotá's CEFE (Centros de Felicidad, or \"Happiness Centers\"), part of a district program to develop cultural and recreational facilities and improve the city's public infrastructure. The park was originally called El Indio, so the project was first known as the El Indio Cultural and Sports Center; the city later renamed the park Las Cometas.",
-   "img": "https://images.adsttc.com/media/images/6b2a/8503/3184/a500/0113/a12c/newsletter/13_CEFE_Cometas-LLANO_6907.jpg?1797948736"
-  },
-  {
-   "title": "House Without a Street / URBAstudios",
-   "url": "https://www.archdaily.com/1190600/house-without-a-street-urbastudios",
+   "title": "Forest Edge House / Marc Thorpe Design",
+   "url": "https://www.archdaily.com/1036677/forest-edge-house-mtd",
    "categories": [
     "Houses"
    ],
-   "pubDate": "2026-12-23T13:00:00+00:00",
-   "description": "An unexpected retreat, concealed by the city and revealed by a simple gate. In-Between House occupies the concealed interior of a traditional city block in Porto . With no direct street frontage andentirely hidden from public view, the house belongs to the city while remaining protected from its noise, exposure andintensity.",
-   "img": "https://images.adsttc.com/media/images/6b25/aa88/b201/a301/8a6b/fba5/newsletter/casa-sem-rua-urbastudios_25.jpg?1797630647"
+   "pubDate": "2026-12-25T12:00:00+00:00",
+   "description": "The Forest Edge house is the fifth solar-powered house built by Edifice Upstate in the West Catskills of New York State. The house is designed by award-winning architect and designer Marc Thorpe. The house is a 1500 sqft two-story, 3 bedrooms, 2 full baths, powered completely by solar energy.",
+   "img": "https://images.adsttc.com/media/images/6931/7257/e123/2a00/01c3/7fbe/newsletter/01.jpg?1764848239"
   },
   {
-   "title": "Villa K / KIRYU ATELIER + T Architects Co.",
-   "url": "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co",
+   "title": "Farmhouse Transformation / Wenink Holtkamp Architecten",
+   "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
    "categories": [
-    "Houses"
+    "Renovation"
    ],
-   "pubDate": "2026-12-23T10:00:00+00:00",
-   "description": "This Architecture is located in a place where the nature of the forest and river. It was built adjacent to the existing building, which is an old Japanese traditional wooden architectural style. We designed the Architecture to harmonize with this traditional architecture and nature. A contrast between traditional old wooden structures and modern, powerful structures made of concrete. It was designed with consideration to the landscape, keeping the height low, and along a sloping land.",
-   "img": "https://images.adsttc.com/media/images/65dc/a04f/d898/3c5e/912b/d892/newsletter/villa-k-kiryu-atelier-plus-t-architects-co_15.jpg?1708957789"
+   "pubDate": "2026-12-25T10:00:00+00:00",
+   "description": "This typical dutch long-gabled farmhouse is located in a protected village and has cultural and historical value. For the renovation, we designed the farmhouse in such a way that towards the village, the historic appearance is preserved and strengthened, but towards the spacious and deep backyard the building unfolds as a modern villa. Both on the outside and on the inside, a contrast has been applied: between historic and contemporary, between seclusion and openness.",
+   "img": "https://images.adsttc.com/media/images/640e/88ef/5319/e118/bbb6/8af4/newsletter/farmhouse-transformation-wenink-holtkamp-architecten_1.jpg?1678674195"
   },
   {
-   "title": "After Dark: Lighting Better Journeys from Street to Seat",
-   "url": "https://www.archdaily.com/1190801/after-dark-lighting-better-journeys-from-street-to-seat",
+   "title": "Tegucigalpa’s Modernist Revolution: Metroplan and the Shift in the Urban Identity of 1970s Honduras",
+   "url": "https://www.archdaily.com/1026205/tegucigalpas-modernist-revolution-metroplan-and-the-shift-in-the-urban-identity-of-1970s-honduras",
    "categories": [],
-   "pubDate": "2026-12-23T09:15:00+00:00",
-   "description": "Network Rail, working in partnership with the Royal Institute of British Architects (RIBA), together with the Society of Light and Lighting (SLL), a division of the Chartered Institution of Building Services Engineers (CIBSE), has launched After Dark: Lighting Better Journeys from Street to Seat, seeking ideas for how lighting can improve the experience of travelling by rail after dark. The challenge invites entrants to rethink the passenger journey after dark, from the surrounding public realm, station approaches and entrances, through concourses, subways, bridges and platforms, exploring how light can enhance every stage of the experience. Designs should demonstrate how innovative lighting",
-   "img": "https://images.adsttc.com/media/images/6b2b/d5d1/3184/a500/0113/a66d/newsletter/Concept_Hero_Image_-_After_Dark_Applied.jpg?1798034905"
-  },
-  {
-   "title": "Rehabilitation of the Orea Forest Fire Lookout Tower, Guadalajara",
-   "url": "https://www.archdaily.com/1190803/rehabilitation-of-the-orea-forest-fire-lookout-tower-guadalajara",
-   "categories": [],
-   "pubDate": "2026-12-23T09:10:00+00:00",
-   "description": "An architectural competition has been launched for the rehabilitation of the former Orea forest fire watchtower, located on the Cerro de San Cristóbal (Guadalajara) within the boundaries of the Alto Tajo Natural Park, and its adaptation into a viewpoint integrated into an interpretive route currently being developed in the area by the Fundación Española de Renaturalización-Rewilding Spain. The competition is organized by the Fundación Española de Renaturalización-Rewilding Spain as part of the BosquEmprende+ project, coordinated by the Fundación COPADE. BosquEmprende+ is supported by the Biodiversity Foundation of the Ministry for the Ecological Transition and the Demographic Challenge (MITECO).",
-   "img": "https://images.adsttc.com/media/images/6b2b/d53d/3184/a500/0113/a66a/newsletter/TORRE_FORESTAL_DE_OREA.jpg?1798034756"
-  },
-  {
-   "title": "An exhibition of exhibitions",
-   "url": "https://www.archdaily.com/1190796/an-exhibition-of-exhibitions",
-   "categories": [],
-   "pubDate": "2026-12-23T09:05:00+00:00",
-   "description": "In \"An Exhibition of Exhibitions,\" the elements that usually frame and support the work take center stage through 18 full-scale (1:1) museographic design typologies developed by Germen Estudio and curated by Giacomo Castagnola, Erik López, and David Miranda. For four months, the gallery at the Museo Universitario de Ciencias y Artes (MUCA) will become an experimental manual in which mobile structures, artisanal constructions, and hanging elements engage in a dialogue, allowing the public to experience, transform, and explore them. The exhibition proposes a reading of the current state of museography in Latin America.",
-   "img": "https://images.adsttc.com/media/images/6b2b/d2aa/3184/a500/0113/a625/newsletter/WhatsApp_Image_2026-12-17_at_2.40.54_PM__1_.jpg?1798034098"
-  },
-  {
-   "title": "Nothing Starts from Zero: How Architecture Built from Waste and Demolition in 2026",
-   "url": "https://www.archdaily.com/1190187/nothing-starts-from-zero-how-architecture-built-from-waste-and-demolition-in-2026",
-   "categories": [],
-   "pubDate": "2026-12-23T07:30:00+00:00",
-   "description": "In Aqaba, along Jordan's coastline, shells discarded by restaurants after serving oysters and mussels found a second life in the perforated facade of a retail store. To produce the panels, architects Sarah Hejazin and Bisher Tabbaa, founders of FADAA, collaborated with local concrete block workshops, incorporating crushed shells into the mix as an aggregate. In October, during Amman Design Week, which they co-directed, Hejazin shared an idea with ArchDaily that runs throughout the studio's work. In her words, \"nothing starts from zero\" .",
-   "img": "https://images.adsttc.com/media/images/6b1c/3d3f/1c72/c970/fd64/d6a3/newsletter/nothing-starts-from-zero-how-architecture-worked-with-what-was-already-there-in-2026_1.jpg?1797012806"
-  },
-  {
-   "title": "Dancing Turtle & Snail / Chiangmai Life Architects",
-   "url": "https://www.archdaily.com/1190598/dancing-turtle-and-snail-chiangmai-life-architects",
-   "categories": [
-    "Hospitality Architecture"
-   ],
-   "pubDate": "2026-12-23T07:00:00+00:00",
-   "description": "Two sculptural bamboo pavilions, designed to evoke the forms of a turtle and a snail, appear to dance with one another amidst the tropical landscape of a cooking school in northern Thailand. Located at the Zabb E Lee Cooking School in Chiang Mai , the project continues an established collaboration between the school and Chiangmai Life Architects. Having previously designed and built five bamboo pavilions for the client, the architects approached these two additions as an opportunity to explore a new level of scale, structural sophistication, and geometric complexity. The architectural challenge was to accommodate larger functional spaces while maintaining the intimate, informal atmosphere of an open-air cooking school.",
-   "img": "https://images.adsttc.com/media/images/6b25/6087/3184/a500/0113/94ef/newsletter/Dancing_Turtle_and_Snail_14.jpg?1797611695"
+   "pubDate": "2026-12-25T07:30:00+00:00",
+   "description": "In 1975, Honduras was under a military regime that had been in power for over a decade, led at the time by General Juan Alberto Melgar Castro. During this period, Tegucigalpa underwent several big and unprecedented changes . The influx of people from various parts of the country due to rural migration transformed the city from a compact urban area into an expanding metropolis. This unexpected growth prompted the government to implement a municipal development and planning scheme, a project that would define the city's future and the evolution of its old town. This article was developed with the collaboration of the Honduran architect Lisandro Calderón, who specializes in Urban Planning and is currently a professor at the Central American Technological University (UNITEC), located in Tegucigalpa , Honduras.",
+   "img": "https://images.adsttc.com/media/images/679b/43f8/088f/c414/b8e4/8273/newsletter/tegucigalpas-modernist-revolution-metroplan-and-the-shift-in-the-urban-identity-of-1970s-honduras_17.jpg?1738228753"
   }
  ]
 }
